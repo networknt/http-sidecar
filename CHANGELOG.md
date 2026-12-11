@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/http-sidecar/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([ffa41c0](https://github.com/networknt/http-sidecar/commit/ffa41c0e790f15e34de55b38d6b523ea61d52d75)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([de88f90](https://github.com/networknt/http-sidecar/commit/de88f90682d0f5b36259a674424ceb688ce4eec8)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/http-sidecar/tree/2.4.1) (2026-10-11)
 
 **Commits:**
