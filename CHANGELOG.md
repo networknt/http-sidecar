@@ -4,6 +4,7 @@
 
 **Commits:**
 
+- upgrade central-publishing to 0.12.0 from 0.11.0 ([e31370d](https://github.com/networknt/http-sidecar/commit/e31370d626566c4497a41459bcbaca618f7c20e0)) (by Steve Hu)
 - upgrade to version 2.4.2 before release in patch branch ([ffa41c0](https://github.com/networknt/http-sidecar/commit/ffa41c0e790f15e34de55b38d6b523ea61d52d75)) (by Steve Hu)
 - upgrade jackson to 2.22.4 from 2.22.3 ([de88f90](https://github.com/networknt/http-sidecar/commit/de88f90682d0f5b36259a674424ceb688ce4eec8)) (by Steve Hu)
 
